@@ -13168,10 +13168,10 @@ pdf-annotate.js@^1.0.0:
     create-stylesheet "^0.3.0"
     object-assign "^4.0.1"
 
-pdfjs-dist@1.10.97:
-  version "1.10.97"
-  resolved "https://registry.yarnpkg.com/pdfjs-dist/-/pdfjs-dist-1.10.97.tgz#d3999586c94b75fe5e6e8161a57c449a13a030fb"
-  integrity sha1-05mVhslLdf5eboFhpXxEmhOgMPs=
+pdfjs-dist@1.10.100:
+  version "1.10.100"
+  resolved "https://registry.yarnpkg.com/pdfjs-dist/-/pdfjs-dist-1.10.100.tgz#d5a250b42482ab6e41d763a795ce7cdebe6b1894"
+  integrity sha512-aCfONGqlBeazYxik3rjd7xaoCKMRYECwZSCC3EC3weqibF2V1Bp/v9WZbF7Lyy5Q6UE4NqOYu126r7U+Le4Uhg==
   dependencies:
     node-ensure "^0.0.0"
     worker-loader "^1.0.0"
